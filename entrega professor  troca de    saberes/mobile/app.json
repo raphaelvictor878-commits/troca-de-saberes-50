@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Troca de Saberes 50+",
+    "slug": "troca-de-saberes-50",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {"backgroundColor": "#fbfaf6"},
+    "android": {"package": "br.com.trocadesaberes.mobile"},
+    "ios": {"bundleIdentifier": "br.com.trocadesaberes.mobile"}
+  }
+}

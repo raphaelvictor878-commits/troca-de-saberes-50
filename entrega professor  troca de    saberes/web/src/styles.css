@@ -1,0 +1,100 @@
+.suggestion-panel {
+  margin-top: 24px;
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid #cdded5;
+  border-radius: 16px;
+  background: #f3f7f3;
+  color: #26433b;
+}
+.suggestion-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.suggestion-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  height: 42px;
+  border-radius: 12px;
+  color: #fff;
+  background: #195247;
+}
+.suggestion-header h2 {
+  margin: 0;
+  font:
+    700 clamp(22px, 3vw, 30px)/1.2 Georgia,
+    serif;
+  color: #184b40;
+}
+.suggestion-header button {
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #d1dfd6;
+  border-radius: 50%;
+  background: white;
+  color: #234d42;
+  cursor: pointer;
+}
+.suggestion-header button:focus-visible {
+  outline: 3px solid #427764;
+  outline-offset: 2px;
+}
+.suggestion-content {
+  margin-top: 18px;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.suggestion-content p,
+.suggestion-content ul,
+.suggestion-content ol {
+  margin: 10px 0;
+}
+.suggestion-content > :last-child {
+  margin-bottom: 0;
+}
+.suggestion-content h3,
+.suggestion-content h4 {
+  line-height: 1.35;
+  color: #19493e;
+}
+.suggestion-content .connection-card {
+  background: white;
+  border: 1px solid #d5e2d9;
+  border-left: 4px solid #417b67;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 12px 0;
+}
+.connection-card h4 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+.suggestion-content .connection-card p {
+  margin: 0;
+  max-width: 78ch;
+}
+.suggestion-content ul,
+.suggestion-content ol {
+  padding-left: 1.5em;
+}
+.suggestion-content li + li {
+  margin-top: 8px;
+}
+.suggestion-table {
+  overflow-x: auto;
+}
+.suggestion-table table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.suggestion-table td,
+.suggestion-table th {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #cdded5;
+}

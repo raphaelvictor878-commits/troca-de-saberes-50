@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16
+    container_name: troca-saberes-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: troca_saberes
+      POSTGRES_USER: troca_user
+      POSTGRES_PASSWORD: troca_local_123
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U troca_user -d troca_saberes"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:
